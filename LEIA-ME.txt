@@ -1,0 +1,42 @@
+ACHADOS INTELIGENTES - PROJETO INICIAL
+
+O QUE VEM NO PACOTE
+- Site responsivo em HTML/CSS/JS, sem dependências pagas.
+- Página inicial, categorias, sobre, contato, privacidade e aviso de afiliados.
+- Três guias iniciais de compra.
+- robots.txt e sitemap.xml modelo.
+
+IMPORTANTE
+Este projeto ainda NÃO está publicado na internet e ainda NÃO gera comissões.
+Não há produtos reais nem links de afiliado configurados. Não invente links: entre em um programa oficial, gere seus próprios links e só então acrescente os produtos ao conteúdo.
+O texto de privacidade é um modelo e deve ser ajustado às ferramentas que você realmente instalar.
+Substitua SEU-EMAIL-AQUI pelo seu e-mail de contato.
+Substitua SEU-DOMINIO no robots.txt e sitemap.xml depois de publicar.
+
+COMO TESTAR
+Abra o arquivo index.html no navegador.
+
+COMO PUBLICAR GRÁTIS (GitHub Pages)
+1. Crie uma conta em https://github.com/
+2. Crie um repositório público chamado achados-inteligentes.
+3. Envie todos os arquivos e pastas deste projeto para o repositório (não envie só o ZIP).
+4. No repositório, abra Settings > Pages.
+5. Em Build and deployment, selecione Deploy from a branch.
+6. Escolha a branch main e a pasta /(root), depois salve.
+7. O GitHub mostrará o endereço público do site após a publicação.
+
+PRÓXIMAS ETAPAS PARA AFILIADOS
+1. Cadastre-se nos programas oficiais e confira regras e critérios de aprovação.
+2. Escolha produtos que você conhece ou consegue pesquisar com cuidado.
+3. Crie uma página ou artigo útil para cada assunto/produto.
+4. Insira seus links de afiliado nos locais adequados e informe claramente que podem gerar comissão.
+5. Atualize preços e disponibilidade; não prometa resultados ou características sem confirmação.
+
+SEO
+- Cada página tem título e estrutura própria.
+- Publique conteúdo original, útil e revisado.
+- Não copie descrições de lojas.
+- Configure Google Search Console depois de publicar e envie o sitemap.
+- Indexação e tráfego orgânico não são garantidos e podem levar tempo.
+
+O projeto é um ponto de partida técnico, não uma promessa de renda.
